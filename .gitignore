@@ -1,0 +1,5 @@
+# Private working files — never publish the invitation artwork or photo
+invitation-*.png
+invitation-*.jpg
+_erased.png
+qr_99.png
